@@ -2,6 +2,7 @@
 
 One line, at most 300 characters, in the agent's own voice: the
 greeting got enterprise observability it never asked for.
+Revised after a first run to give the rollback plan its own beat.
 """
 
 import os
